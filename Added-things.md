@@ -1,9 +1,15 @@
 ## DoseActor
 
-- Dose calculation in inhomogeneous volumes with three algorithms :
+- Dose calculation in inhomogeneous volumes.
+
+  For attached volume with subvolumes and for voxelized phantoms.
+
+  Three algorithms can be used :
   - Volume ponderation
   - Mass ponderation
   - Max. dose in volume
+
+
 
 ## TLEDoseActor
 
