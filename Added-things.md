@@ -7,4 +7,5 @@
 
 ## TLEDoseActor
 
+ - Dose calculation in inhomogeneous volumes with Mass ponderation algorithm.
  - DoseToWater calculation
