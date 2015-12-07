@@ -1,6 +1,6 @@
 ## DoseActor
 
-- Dose calculation in inhomogeneous volumes, three algorithms :
+- Dose calculation in inhomogeneous volumes with three algorithms :
   - Volume ponderation
   - Mass ponderation
   - Max. dose in volume
