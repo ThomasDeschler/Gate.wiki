@@ -1,3 +1,7 @@
+## VoxelizedMassActor
+
+ - Generation of Mass images (.txt, .root, .mhd) for the calculation of dose in inhomogeneous volume.
+
 ## DoseActor
 
 - Dose calculation in inhomogeneous volumes.
@@ -9,9 +13,11 @@
   - Mass ponderation
   - Max. dose in volume
 
+- Mass image importation for Mass ponderation algorithm.
 
 
 ## TLEDoseActor
 
  - Dose calculation in inhomogeneous volumes with Mass ponderation algorithm.
+ - Mass image importation for dose in inhomogeneous volumes.
  - DoseToWater calculation
