@@ -8,10 +8,10 @@
 
   For attached volume with subvolumes and for voxelized phantoms.
 
-  Three algorithms can be used :
+  Algorithms who can be used :
   - Volume ponderation
   - Mass ponderation
-  - Max. dose in volume
+  - <del>Max. dose in volume</del> (removed)
 
 - Mass image importation for Mass ponderation algorithm.
 
