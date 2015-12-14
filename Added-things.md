@@ -38,3 +38,7 @@
    `/gate/actor/[Actor Name]/enableDoseToWater      true`  
    `/gate/actor/[Actor Name]/enableSquaredDoseToWater   true`  
    `/gate/actor/[Actor Name]/enableUncertaintyDoseToWater   true`  
+
+## Limitation with voxelized phantom
+  * For now it's not possible to choose an actor resolution smaller than the phantom's resolution.  
+  * It is mandatory to attach directly the phantom to the actor.
