@@ -8,19 +8,17 @@
 
 ## DoseActor
 
-- Dose calculation in inhomogeneous volumes.
+* Dose actor modification for inhomogeneous volumes and voxelized phantoms.
 
-  For attached volume with subvolumes and for voxelized phantoms.
-
-  Algorithms who can be used :
-  - Volume weighting (by default)  
+   Algorithms who can be used :
+  * Volume weighting (by default)  
     `/gate/actor/[Actor Name]/setDoseAlgorithm       VolumeWeighting`
-  - Mass weighting  
+  * Mass weighting  
     `/gate/actor/[Actor Name]/setDoseAlgorithm       MassWeighting`
-  - <del>Max. dose in volume</del> (removed)  
+  * <del>Max. dose in volume</del> (removed)  
     <del>`/gate/actor/[Actor Name]/setDoseAlgorithm       VolumeMax`</del>
 
-- Mass image (.txt, .root, .mhd) importation for Mass ponderation algorithm :  
+* Mass image (.txt, .root, .mhd) importation for Mass ponderation algorithm :  
   `/gate/actor/[Actor Name]/importMassFile         path/to/MassImage`
 
   **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
