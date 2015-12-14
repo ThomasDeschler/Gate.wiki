@@ -1,6 +1,6 @@
 ## VoxelizedMassActor
 
- - Generation of Mass images (.txt, .root, .mhd) for the calculation of dose in inhomogeneous volume.  
+ - Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
    `/gate/actor/addActor VoxelizedMassActor           [Actor Name]`  
    `/gate/actor/[Actor Name]/enableMass      true` _(activated by default)_  
    Note : the unit of mass images is **kg**.
