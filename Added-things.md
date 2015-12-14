@@ -1,8 +1,10 @@
 ## VoxelizedMassActor
 
  - Generation of Mass images (.txt, .root, .mhd) for the calculation of dose in inhomogeneous volume.  
-   `/gate/actor/[Actor Name]/enableMass      true`  
+   `/gate/actor/[Actor Name]/enableMass      true` _(activated by default)_  
    Note : the unit of mass images is **kg**.
+
+  **Important note :** Depending on the complexity your simulation's geometry, the mass calculation can take a lot of time !
 
    This actor is a _3D matrix actor (Image actor)_ look at the OpenGATE official wiki for more informations.
 
