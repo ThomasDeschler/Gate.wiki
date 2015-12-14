@@ -25,7 +25,7 @@
   The solution is to use the _VoxelizedMassActor_ to generate the mass image one time for all.
 
 
-## TLEDoseActor (experimental)
+## TLEDoseActor (experimental - not in the pull request)
 
  - Dose calculation in inhomogeneous volumes with Mass weighting algorithm :  
    `/gate/actor/[Actor Name]/enableNewMass           true`
