@@ -25,7 +25,7 @@
   `/gate/actor/[Actor Name]/importMassFile         path/to/MassImage`
 
   **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
-  The solution is to use the _VoxelizedMassActor_ to generate the mass image one time for all.
+  The solution is to use the _VoxelizedMassActor_ to generate the mass image one time for all and import it with _importMassFile_.
 
 
 ## TLEDoseActor (experimental - not in the pull request)
