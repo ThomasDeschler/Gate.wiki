@@ -19,7 +19,7 @@ They can be :
 * Imported with :  
   `/gate/actor/[Actor Name]/importMassImage         path/to/MassImage`
 
-  **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
+  **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a lot of time !
   The solution is to use the command _exportMassImage_ to generate the mass image one time for all and import it with _importMassFile_.
 
 
