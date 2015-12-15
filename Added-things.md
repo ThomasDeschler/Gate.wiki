@@ -1,13 +1,13 @@
-## VoxelizedMassActor
+## <del>VoxelizedMassActor</del> (merged with DoseActor)
 
- - Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
+ <del>- Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
    `/gate/actor/addActor VoxelizedMassActor           [Actor Name]`  
    `/gate/actor/[Actor Name]/enableMass      true` _(activated by default)_  
    Note : the unit of mass images is **kg**.
 
-  **Important note :** Depending on the complexity your simulation's geometry, the mass calculation can take a lot of time !
+  <del>**Important note :** Depending on the complexity your simulation's geometry, the mass calculation can take a lot of time !
 
-   This actor is a _3D matrix actor (Image actor)_ look at the OpenGATE official wiki for more informations.
+   <del>This actor is a _3D matrix actor (Image actor)_ look at the OpenGATE official wiki for more informations.</del>
 
 ## DoseActor
 
@@ -21,11 +21,17 @@
   * <del>Max. dose in volume</del> (removed)  
     <del>`/gate/actor/[Actor Name]/setDoseAlgorithm       VolumeMax`</del>
 
-* Mass image (.txt, .root, .mhd) importation for Mass ponderation algorithm :  
-  `/gate/actor/[Actor Name]/importMassFile         path/to/MassImage`
+### Mass image import/export
+
+Mass images (.txt, .root, .mhd) are used by the mass ponderation algorithm.  
+They can be :
+* Exported with :  
+  `/gate/actor/[Actor Name]/exportMassImage         path/to/MassImage`
+* Imported with :  
+  `/gate/actor/[Actor Name]/importMassImage         path/to/MassImage`
 
   **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
-  The solution is to use the _VoxelizedMassActor_ to generate the mass image one time for all and import it with _importMassFile_.
+  The solution is to use the command _exportMassImage_ to generate the mass image one time for all and import it with _importMassFile_.
 
 
 ## TLEDoseActor (experimental - not in the pull request)
