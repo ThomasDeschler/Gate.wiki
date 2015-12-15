@@ -22,6 +22,12 @@ They can be :
   **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
   The solution is to use the command _exportMassImage_ to generate the mass image one time for all and import it with _importMassFile_.
 
+
+## Limitation with voxelized phantom
+  * MassWeighting algorithm only work with phantoms imported with _ImageRegularParametrisedVolume_.  
+  * For now it's not possible to choose an actor resolution smaller than the phantom's resolution.  
+  * It is mandatory to attach directly the phantom to the actor.
+
 ## <del>VoxelizedMassActor</del> (merged with DoseActor)
 
  <del>- Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
@@ -43,7 +49,3 @@ They can be :
    `/gate/actor/[Actor Name]/enableDoseToWater      true`  
    `/gate/actor/[Actor Name]/enableSquaredDoseToWater   true`  
    `/gate/actor/[Actor Name]/enableUncertaintyDoseToWater   true`  
-
-## Limitation with voxelized phantom
-  * For now it's not possible to choose an actor resolution smaller than the phantom's resolution.  
-  * It is mandatory to attach directly the phantom to the actor.
