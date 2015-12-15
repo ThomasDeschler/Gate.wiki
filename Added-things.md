@@ -1,14 +1,3 @@
-## <del>VoxelizedMassActor</del> (merged with DoseActor)
-
- <del>- Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
-   `/gate/actor/addActor VoxelizedMassActor           [Actor Name]`  
-   `/gate/actor/[Actor Name]/enableMass      true` _(activated by default)_  
-   Note : the unit of mass images is **kg**.
-
-  <del>**Important note :** Depending on the complexity your simulation's geometry, the mass calculation can take a lot of time !
-
-   <del>This actor is a _3D matrix actor (Image actor)_ look at the OpenGATE official wiki for more informations.</del>
-
 ## DoseActor
 
 * Dose actor modification for inhomogeneous volumes and voxelized phantoms.
@@ -33,6 +22,16 @@ They can be :
   **Important note :** If no mass image is imported when using the mass weighting algorithm, Gate will calculate the mass during the simulation and this can take a real lot of time !
   The solution is to use the command _exportMassImage_ to generate the mass image one time for all and import it with _importMassFile_.
 
+## <del>VoxelizedMassActor</del> (merged with DoseActor)
+
+ <del>- Generation of mass images (.txt, .root, .mhd) of a given volume for the calculation of dose in inhomogeneous volume.  
+   `/gate/actor/addActor VoxelizedMassActor           [Actor Name]`  
+   `/gate/actor/[Actor Name]/enableMass      true` _(activated by default)_  
+   Note : the unit of mass images is **kg**.
+
+  <del>**Important note :** Depending on the complexity your simulation's geometry, the mass calculation can take a lot of time !
+
+   <del>This actor is a _3D matrix actor (Image actor)_ look at the OpenGATE official wiki for more informations.</del>
 
 ## TLEDoseActor (experimental - not in the pull request)
 
