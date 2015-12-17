@@ -23,10 +23,16 @@ They can be :
   The solution is to use the command _exportMassImage_ to generate the mass image one time for all and import it with _importMassFile_.
 
 
-## Limitation with voxelized phantom
+## Limitation
+
+### With voxelized phantom
   * MassWeighting algorithm only work with phantoms imported with _ImageRegularParametrisedVolume_.  
   * For now it's not possible to choose an actor resolution smaller than the phantom's resolution.  
   * It is mandatory to attach directly the phantom to the actor.
+
+### With volume geometry
+  * The dosels resolution must be reasonably low otherwise the time of calculation can be excessively long !
+(and can need a lot of memory !)
 
 ## <del>VoxelizedMassActor</del> (merged with DoseActor)
 
