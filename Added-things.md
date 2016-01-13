@@ -26,7 +26,7 @@ They can be :
 ## Limitation
 
 ### With voxelized phantom
-  * MassWeighting algorithm only work with phantoms imported with _ImageRegularParametrisedVolume_.  
+  * MassWeighting algorithm work with phantoms imported with _ImageRegularParametrisedVolume_ and _ImageNestedParametrisedVolume_.  
   * For now it's not possible to choose an actor resolution smaller than the phantom's resolution.  
   * It is mandatory to attach directly the phantom to the actor.
 
