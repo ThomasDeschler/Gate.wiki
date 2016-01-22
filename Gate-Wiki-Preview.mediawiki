@@ -37,7 +37,7 @@ Mass images (.txt, .root, .mhd) can be imported and exported to be used by the m
 * '''Important note :''' If no mass image is imported when using the mass weighting algorithm Gate will calculate the mass during the simulation (this can take a lot of time).
 The command exportMassImage can be used to generate the mass image of the DoseActor attached volume one time for all and import it with the importMassFile command.
 
-=====Limitations :=====
+=====Limitations=====
 
 * '''With voxelized phantom :'''
 ** MassWeighting algorithm work with phantoms imported with ''ImageRegularParametrisedVolume'' and ''ImageNestedParametrisedVolume''.
