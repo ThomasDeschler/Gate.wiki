@@ -1,0 +1,47 @@
+===Dose calculation algorithms===
+
+The DoseActor can use a new dose calculation algorithm, it is useful when the attached volume material is not homogeneous. For example :
+* When DoseActor resolution is not the same as the voxelized phantom.
+* When attached volume contains daughter(s).
+
+=====Algorithms available :=====
+* Volume weighting (used by default)
+* Mass weighting (new one)
+
+====Volume weighting algorithm (used by default)====
+
+This algorithm is used by default by the DoseActor. It ponderate the absorbed dose of each material of the dosel by the fraction of material volume over the dosel volume then sum it all to get the total absorbed dose in the attached volume.
+
+The algorithm can be defined with the command :
+ /gate/actor/[Actor Name]/setDoseAlgorithm VolumeWeighting
+
+====Mass weighting algorithm (new)====
+
+This algorithm calculate the dose of each dosels by taking dosel's deposited energy and divide it by its corresponding mass. 
+
+This algorithm can be chosen with the command :
+ /gate/actor/[Actor Name]/setDoseAlgorithm MassWeighting
+
+=====Mass image=====
+
+Mass images (.txt, .root, .mhd) can be imported and exported to be used by the mass weighting algorithm.
+
+* Exportation :
+ /gate/actor/[Actor Name]/exportMassImage path/to/MassImage
+
+* Importation :
+ /gate/actor/[Actor Name]/importMassImage path/to/MassImage
+
+* When the mass weighting algorithm is used on a unvoxelized volume, depending on the dosel's resolution of the DoseActor the computation can take a very long time. 
+
+* '''Important note :''' If no mass image is imported when using the mass weighting algorithm Gate will calculate the mass during the simulation (this can take a lot of time).
+The command exportMassImage can be used to generate the mass image of the DoseActor attached volume one time for all and import it with the importMassFile command.
+
+=====Limitations :=====
+
+* '''With voxelized phantom :'''
+** MassWeighting algorithm work with phantoms imported with ''ImageRegularParametrisedVolume'' and ''ImageNestedParametrisedVolume''.
+** For now it's not possible to choose an actor resolution smaller than the phantom's resolution.
+** It is mandatory to attach directly the phantom to the actor.
+
+* '''With unvoxelized geometry :''' The dosels resolution must be reasonably low otherwise the time of calculation can be excessively long ! (and can need a lot of memory !)
