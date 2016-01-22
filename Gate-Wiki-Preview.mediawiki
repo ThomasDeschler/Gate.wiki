@@ -10,7 +10,7 @@ The DoseActor can use a new dose calculation algorithm, it is useful when the at
 
 ====Volume weighting algorithm (used by default)====
 
-This algorithm is used by default by the DoseActor. It ponderate the absorbed dose of each material of the dosel by the fraction of material volume over the dosel volume then sum it all to get the total absorbed dose in the attached volume.
+This algorithm is used by default by the DoseActor. The absorbed dose of each material of the dosel is ponderated by the fraction of materials volume.
 
 The algorithm can be defined with the command :
  /gate/actor/[Actor Name]/setDoseAlgorithm VolumeWeighting
