@@ -4,7 +4,7 @@ The DoseActor can use a new dose calculation algorithm, it is useful when the at
 * When DoseActor resolution is not the same as the voxelized phantom.
 * When attached volume contains daughter(s).
 
-=====Algorithms available :=====
+=====Algorithms available=====
 * Volume weighting (used by default)
 * Mass weighting (new one)
 
