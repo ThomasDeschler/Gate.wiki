@@ -1,10 +1,12 @@
 ====Dose calculation algorithms====
 
-The DoseActor can use a new dose calculation algorithm, it is useful when the attached volume material is not homogeneous. For example :
+The DoseActor can use a new dose calculation algorithm, it is useful when the attached volume material is not homogeneous.
+
+For example :
 * When DoseActor resolution is not the same as the voxelized phantom.
 * When attached volume contains daughter(s).
 
-======Algorithms available======
+'''Algorithms available :'''
 * Volume weighting (used by default)
 * Mass weighting (new one)
 
@@ -17,12 +19,12 @@ The algorithm can be defined with the command :
 
 =====Mass weighting algorithm (new)=====
 
-This algorithm calculate the dose of each dosels by taking dosel's deposited energy and divide it by its corresponding mass. 
+This algorithm calculate the dose of each dosels by taking deposited energy and divide it by its mass. 
 
 This algorithm can be chosen with the command :
  /gate/actor/[Actor Name]/setDoseAlgorithm MassWeighting
 
-======Mass image======
+'''Mass image :'''
 
 Mass images (.txt, .root, .mhd) can be imported and exported to be used by the mass weighting algorithm.
 
@@ -36,8 +38,8 @@ Mass images (.txt, .root, .mhd) can be imported and exported to be used by the m
 
 * '''Important note :''' If no mass image is imported when using the mass weighting algorithm Gate will calculate the mass during the simulation (this can take a lot of time).
 The command exportMassImage can be used to generate the mass image of the DoseActor attached volume one time for all and import it with the importMassFile command.
-
-======Limitations======
+ 
+'''Limitations :'''
 
 * '''With voxelized phantom :'''
 ** MassWeighting algorithm work with phantoms imported with ''ImageRegularParametrisedVolume'' and ''ImageNestedParametrisedVolume''.
