@@ -10,7 +10,7 @@ For example :
 * Volume weighting (used by default)
 * Mass weighting (new one)
 
-=====Volume weighting algorithm (default)=====
+=====Volume weighting algorithm=====
 
 This algorithm is used by default by the DoseActor. The absorbed dose of each material of the dosel is ponderated by the fraction of materials volume.
 
