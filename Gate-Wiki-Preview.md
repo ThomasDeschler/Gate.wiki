@@ -1,0 +1,1 @@
+Section published on the [Gate Wiki](http://wiki.opengatecollaboration.org/index.php/Users_Guide_V7.1:Readout_parameters_for_Radiotherapy_applications:_Actors#Dose_calculation_algorithms).
